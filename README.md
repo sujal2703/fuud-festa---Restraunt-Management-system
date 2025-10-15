@@ -1,2 +1,19 @@
-# fuud-festa---Restraunt-Management-system
-A Java Swing-based Restaurant Management System that streamlines restaurant operations like order taking, menu management, billing, and table tracking. Using JDBC with MySQL, it ensures secure data handling, real-time updates, and an efficient, user-friendly interface for smooth restaurant management.
+# Welcome to Restaurant Reservation System
+
+**This project is for education purposes.**
+
+![RestaurantReservationSystem image](snapshots/mode.png)
+
+![RestaurantReservationSystem image](snapshots/login.png)
+
+![RestaurantReservationSystem image](snapshots/addingNewUser.png)
+
+![RestaurantReservationSystem image](snapshots/tables.png)
+
+![RestaurantReservationSystem image](snapshots/billsDashboard.png)
+
+![RestaurantReservationSystem image](snapshots/clientDashboard.png)
+
+![RestaurantReservationSystem image](snapshots/cookerDashboard.png)
+
+![RestaurantReservationSystem image](snapshots/waiterDashBoard.png)
